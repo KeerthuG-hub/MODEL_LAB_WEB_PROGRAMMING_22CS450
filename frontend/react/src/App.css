@@ -1,0 +1,74 @@
+.app {
+  min-height: 100vh;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+.box {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #ddd;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+h1,
+h2,
+p {
+  margin: 0 0 12px;
+}
+
+.form,
+.card {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+input,
+select,
+button {
+  padding: 10px;
+  font-size: 14px;
+}
+
+button {
+  border: 0;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.light {
+  background: #777;
+}
+
+.danger {
+  background: #c62828;
+}
+
+.msg {
+  color: #c62828;
+}
+
+.card {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+@media (max-width: 700px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
